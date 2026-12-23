@@ -1,15 +1,23 @@
 {
-  "version": 1,
-  "generated_at": 1797936829480,
+  "version": 2,
+  "generated_at": 1798020490188,
   "cdn_url": "https://kesharrpm.github.io/the-superstar",
   "files": {
     "asset-context.json": {
-      "sha256": "b4b7cb172aa8ec43df340ea8c3ef14e08f5cd9814a10da6f11ea7bff6a26689a",
+      "sha256": "16ddd9d452b75e0b98a5e001ee46776f71f3a18149a9ef91dac53aed2f496277",
       "size": 14251
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/album/ad_la/album_nicole_kidman_verse_1.png": {
       "sha256": "c0b11564c310ec076404684ae9d6b69f4f527e00143941e14989747a8d0495b9",
       "size": 126542
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/album/eternal_sunshine.png": {
+      "sha256": "6b68e3d99b1902a81c92aaa3029c02560eb20f6ab02146ec6e8351f023fa9b88",
+      "size": 92934
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/album/petal.png": {
+      "sha256": "699a97753253de838749130c272992f21040e36a52319da19164ac78bbba7200",
+      "size": 68505
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/artist_name/ad_la/artistname_ad_la_dance.png": {
       "sha256": "b80a8a7720ac72ef57eb452814e7e2327a1619525ce35f6fd1d4c6299832a7cb",
@@ -22,6 +30,18 @@
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/artist_name/ad_la/artistname_ad_la_vocal.png": {
       "sha256": "a09cb106c32f95698b2a7ec8362b6fa64cef075142f74c31e3b9e5bf398e8998",
       "size": 1382
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/artist_name/ariana_grande/artistname_ariana_grande_d.png": {
+      "sha256": "dcf204f48e571d798db7d12d512def37a66dd26a317977518d59fccddaa72f56",
+      "size": 1512
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/artist_name/ariana_grande/artistname_ariana_grande_r.png": {
+      "sha256": "ea4157a8a77b5184476f61bc88b5cab491a644c8810c25d02c4c5db6f40aef42",
+      "size": 1427
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/artist_name/ariana_grande/artistname_ariana_grande_v.png": {
+      "sha256": "05f205d63fcd1cef3854d90c2181fbb302220847dfafce8b7599e55c7182ae33",
+      "size": 1487
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ad_la/c_l_nicole_kidman_ad_la_1.png": {
       "sha256": "0575a2a4fbe1e5a052b15583d62a4f9c7fbcf291d923889b3cdc08a0d9c95cd2",
@@ -71,6 +91,198 @@
       "sha256": "af35ee3379a6cb6ceb51758a1d0e47598252d96344ea4f395db2113654b3039d",
       "size": 24014
     },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_l_eternal_sunshine_d.png": {
+      "sha256": "8de713537688e2aa22a3059e44147008e53662ec400289388ae0409ce2456325",
+      "size": 96245
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_l_eternal_sunshine_d_p.png": {
+      "sha256": "377e828f5f147ed9ee0cb7b0d5bbb8ed92b6e02ea9c54a317f81c7d56ba450be",
+      "size": 117132
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_l_eternal_sunshine_r.png": {
+      "sha256": "9731e461a54d8fc5b041e6c6ce119f03b86f6de4c9908e74937fd492e8dc987d",
+      "size": 109549
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_l_eternal_sunshine_r_p.png": {
+      "sha256": "54cc552b433cc8942f9ea17b77f97c35d507c406c79671fbd0a6a563cb8af795",
+      "size": 124464
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_l_eternal_sunshine_v.png": {
+      "sha256": "ddde6fa040234c6f39261a879d72f3c5108408d86d76667c57da83aa0189e54b",
+      "size": 102640
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_l_eternal_sunshine_v_p.png": {
+      "sha256": "263c049210d6be479f27b22cda55013c262ab4cf0fcf36d9370f52b951ab92ca",
+      "size": 118188
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_s_eternal_sunshine_d.png": {
+      "sha256": "1035904cbba8477705b709a7a6ddb7ea0ebbfba4b8ecf3a6d5ff3eb51900fcf3",
+      "size": 15715
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_s_eternal_sunshine_d_p.png": {
+      "sha256": "9a2f41e250e38701cb9e64cb33e965dc53fec47783583ead07ae9f75fb0ff207",
+      "size": 22115
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_s_eternal_sunshine_r.png": {
+      "sha256": "c93a319fc1a9eb7447db942317f48122d72b083869bb2bd41409173c5fa317dd",
+      "size": 20298
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_s_eternal_sunshine_r_p.png": {
+      "sha256": "4f32deaf4a279e55ee73f1becae70ef5a1cf37c718d93a414c8663b39737f27e",
+      "size": 23284
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_s_eternal_sunshine_v.png": {
+      "sha256": "4f21dde9c7a5bfbbbd73bc8994e941f2e80123ca237393ee153f37d9227f88e1",
+      "size": 19532
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/eternal_sunshine/c_s_eternal_sunshine_v_p.png": {
+      "sha256": "0ecb6ec0a42b8cf475db8c08c1846a3906ab10baac650c0fa74c35072a74920c",
+      "size": 22524
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_l_hate_that_i_d.png": {
+      "sha256": "6bd62fc8600031c2f9cae0481e931f638dcbf8e9d9a32e0ac1f78a9ccdc47ac4",
+      "size": 108999
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_l_hate_that_i_d_p.png": {
+      "sha256": "e30675a37521bf7c3f529e6453cf15a34c4de0f94d6cbba9d50b9bfce15cb11f",
+      "size": 121940
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_l_hate_that_i_r.png": {
+      "sha256": "e596cc49214862b8b8bc53f7207ec2b59e4d21d4a2b34aac3e6d28d4c557ee13",
+      "size": 93653
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_l_hate_that_i_r_p.png": {
+      "sha256": "82b2c0ff2beb327f1d0d6aeb0aa7990f665d15cd4ab35b335b5e62f5511afe32",
+      "size": 115710
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_l_hate_that_i_v.png": {
+      "sha256": "a105ec405d53d04c499c76b4a980dc98c724f0068a30d75328acc80e79f43316",
+      "size": 100313
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_l_hate_that_i_v_p.png": {
+      "sha256": "4107b18b36a9716e924caa6ca3b527cb28b6a407d9cf508ff540d9be6c2b9ba7",
+      "size": 120768
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_s_hate_that_i_d.png": {
+      "sha256": "919571ffff11873074acfc3fce7d5d801ca0e7e024146c7f6906fe93b6a011c2",
+      "size": 17194
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_s_hate_that_i_d_p.png": {
+      "sha256": "364834ad9f85b64822bd1f01cdbc617e89090e8c1de203f42a4b21218d61da21",
+      "size": 21186
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_s_hate_that_i_r.png": {
+      "sha256": "bf4ea87c422dd8c887736255a7079dd5ac5711795557472bbd12ff9c0476dd57",
+      "size": 15801
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_s_hate_that_i_r_p.png": {
+      "sha256": "162f8c822aee90fb97ce6a15ab9eaef44bb375a9dc7f4e9d3e22e1ac754e3193",
+      "size": 21589
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_s_hate_that_i_v.png": {
+      "sha256": "f770e0e5d635af5a59eb30bbc4998b175fa5af148e1c960b516e2a49815118fa",
+      "size": 16186
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/hate_that_i/c_s_hate_that_i_v_p.png": {
+      "sha256": "572fd75cba9bb1516ef31c29b5134c2b44964b85b05a9673aa26eb0b156e4ad8",
+      "size": 21247
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_l_petal_d.png": {
+      "sha256": "003e323914cd63b38282bcdba31b34c223bf2736e5f32725dfd97a22b70ba327",
+      "size": 63161
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_l_petal_d_p.png": {
+      "sha256": "80fbd78d649fb369cd947c2b0d2b447c0fdf49d84b9b45d76babb574db5ce7ce",
+      "size": 111462
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_l_petal_r.png": {
+      "sha256": "f2632bb10a7bdd3a0d15d404046eb91c5c07ad24c1ddb4262f74108fa87338bb",
+      "size": 143255
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_l_petal_r_p.png": {
+      "sha256": "86c7e980a447db85d60ea943866e088e7a94db853c4f370a97504cd173e13a98",
+      "size": 149088
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_l_petal_v.png": {
+      "sha256": "53aee45a41e7bde8d05490f02c6ea4b2157762020f2e2a83bb2b62eccc73f541",
+      "size": 76389
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_l_petal_v_p.png": {
+      "sha256": "992db15192f74323ebe3c1d5e592ddafce18e21f09dc0fe83e8de2679f4549f3",
+      "size": 129342
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_s_petal_d.png": {
+      "sha256": "da67d61ad228fabc53908b3848ceaa85e8f1e67d5dad271699455cf600420bc6",
+      "size": 12768
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_s_petal_d_p.png": {
+      "sha256": "f043d46d052e4e1192b0f38febe704484aed34597b56da71a0b22bf37ca63730",
+      "size": 21430
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_s_petal_r.png": {
+      "sha256": "4810b3781bfa67b4f14cc8637b505904db9b80d61ed5a3b65af6f77d1d108da6",
+      "size": 23026
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_s_petal_r_p.png": {
+      "sha256": "b78df4c3157b172514eb247b615088decaa72ef2ae72561e85c21429d6589c5f",
+      "size": 24968
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_s_petal_v.png": {
+      "sha256": "c87f0931a63762ca6e54eb30f6e6d1a0a6bbff8ebbb1092536729fa64174e041",
+      "size": 16166
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/petal/c_s_petal_v_p.png": {
+      "sha256": "7227687fc97b48ed167d3aeb5ff407a20b6a2ea6ea8cbf31fb9a892c3e536f30",
+      "size": 24293
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_l_we_cant_be_friends_d.png": {
+      "sha256": "bad48d2d2b525bcf5f628ce39a2ab8b05c53b25c705600fcb228ffe70307337d",
+      "size": 118782
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_l_we_cant_be_friends_d_p.png": {
+      "sha256": "851438abd18930a1b7ebbf87a01cc84ce6f72a44f67bf352f85fbacec6fbb43d",
+      "size": 131515
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_l_we_cant_be_friends_r.png": {
+      "sha256": "369fe17de7269d8777f9a15c9e0b233356efee63aa8825ccd3dc81df6d86f892",
+      "size": 120633
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_l_we_cant_be_friends_r_p.png": {
+      "sha256": "6a186fd4b5f8626ce699395023db5df3fcd9c6ec8ac401212679e87d76cc5d1e",
+      "size": 131950
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_l_we_cant_be_friends_v.png": {
+      "sha256": "3eb81703df80828e21d2d9a9630e274b1aafed8caf9840ff23f6388c58fc33a6",
+      "size": 113628
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_l_we_cant_be_friends_v_p.png": {
+      "sha256": "30fdd5965035c86f401cba37974820f0ca2c95a91a38528de5adb5636a78091d",
+      "size": 130885
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_s_we_cant_be_friends_d.png": {
+      "sha256": "1cfbef729420bf843e7be56118f0b656863df891375b164f0eed43ead7f9c09d",
+      "size": 19655
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_s_we_cant_be_friends_d_p.png": {
+      "sha256": "ced7a0c054be41753baacd3c35e1220cbd39f4f03918cc0b84420c9b999bb064",
+      "size": 23715
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_s_we_cant_be_friends_r.png": {
+      "sha256": "ff8cc079a37ae8717739cdf13d03d8b8d882e9bb230e31274064cd0d0549f30d",
+      "size": 19728
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_s_we_cant_be_friends_r_p.png": {
+      "sha256": "2712f01169eaaade1066d66523787a7d4448f2e6f4b5dd73fce3abc0f25432a5",
+      "size": 23787
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_s_we_cant_be_friends_v.png": {
+      "sha256": "6fbd21540e373f56b9fed5f6d1b8d0e76907caf46a8b4f64fc09daade8548005",
+      "size": 19835
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card/ariana_grande/we_cant_be_friends/c_s_we_cant_be_friends_v_p.png": {
+      "sha256": "b2014d9ee5753af8ebac5aa66739dbf6c1a6540b4e02e71e3e4593614a3b1ef1",
+      "size": 23790
+    },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/card_book/ad_la/cardbook_mybg.png": {
       "sha256": "6ac4f20b3fd229ea7ab3af8c55783408d6194d8f7778787875881f501c97fa51",
       "size": 210599
@@ -82,6 +294,34 @@
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/emblem/ad_la_nicole_kidman_emblem_custom.png": {
       "sha256": "30bd131f0560140eb45e0d6ef2ce4cbc1b9a54431e7f232c60b995d363c4160d",
       "size": 3003
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/emblem/emblem_ariana_grande.png": {
+      "sha256": "7493a91db21f37eac3f15a2319dbf7c9910684de374ed7e71652ad2a6a68d9c4",
+      "size": 3481
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_l_petal_d_em.png": {
+      "sha256": "87e30d1c667b1216ccc70e2ebb725699f4cf689cb0ec3aad709d6b7393c83fb8",
+      "size": 53724
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_l_petal_r_em.png": {
+      "sha256": "d2a1dd07bc5f3bae712913fc0f682888b6d71b262e2f5ef3c1bea81b8577f921",
+      "size": 112477
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_l_petal_v_em.png": {
+      "sha256": "ee0f035daca85f6cf5b5f7484a273078ec5a2d20abf74555d5515ca9c2807616",
+      "size": 66323
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_s_petal_d_em.png": {
+      "sha256": "552a9af03b28469321a483de8ff8c8c42837d7a12bc300b2cd1f7220254a97a0",
+      "size": 12519
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_s_petal_r_em.png": {
+      "sha256": "c0c74507346a4d28f343edb2917d70911d7834856a9e9f3d56fd4fc5ee5717ef",
+      "size": 20198
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_s_petal_v_em.png": {
+      "sha256": "c10ee7dcb7d6354752c26007ddd2bfa85da1a2b6ea54e99d7bdda8810351fd43",
+      "size": 14737
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/large/ad_la/nicole_kidman/c_l_ad_la_dance_em.png": {
       "sha256": "0263f6d241c6dca6a09d3be5c7633c6dfb93b6cd68cf86ffe58516efde4b11e6",
@@ -115,9 +355,49 @@
       "sha256": "ce8503785c031c3c610b9bd065c3a7c3551e5fdc899b181796be7d0fc1fc8053",
       "size": 777433
     },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/music_background_image/ariana_grande/ingame_bg_eternal_sunshine.png": {
+      "sha256": "9b7c214ccc53a5518aef226acd724421e2bc9e84607bc6a8b58c5f43937a41f5",
+      "size": 473647
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/music_background_image/ariana_grande/ingame_bg_petal.png": {
+      "sha256": "8c2072af3fcfef69b15eb177fb2236a82b444495212c5801fa08330fef3ca698",
+      "size": 1255799
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/my_lobby/mylobby_bg_eternal_sunshine_l.png": {
+      "sha256": "0234da87c5a39fa93523660788ef5176fa5d5123ff0d46654dcbb6bffd278f49",
+      "size": 542826
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/my_lobby/mylobby_bg_eternal_sunshine_s.png": {
+      "sha256": "f2273caacc5e1693c6488b8947f12e463c56e9b0e8120f8ff99a672fc9e99d3b",
+      "size": 40233
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/my_lobby/mylobby_bg_petal_l.png": {
+      "sha256": "610a8fe4049726664c087056b5b200aaa5be8729c7e25257413d1c07996f8e18",
+      "size": 1150778
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/my_lobby/mylobby_bg_petal_s.png": {
+      "sha256": "0288f3b2a313e7a3246418fcfb5ce380812144b194f6ae48eb1f7dbed816740e",
+      "size": 57800
+    },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/profile/ad_la/p_ad_la.png": {
       "sha256": "0bc584a567717f19cc0c15238b05064843b8cbdc0760c5fe7ed26ada74eb6915",
       "size": 30730
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/profile/p_eternal_sunshine.png": {
+      "sha256": "503379994bb8a887641bb5f4aaf16748ab0edb27f0ac915558474a6492fe6cf2",
+      "size": 25871
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/profile/p_hate_that_i.png": {
+      "sha256": "9d0effc3620d99bb1346781dbd7a8139c2af3fb06e06fba5a5e7a5da9c874c72",
+      "size": 29318
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/profile/p_petal.png": {
+      "sha256": "408d16a71d7c7b21ab5eafae78edf2b9e83d46ceab9d894fc0936e409a3cc601",
+      "size": 19414
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/profile/p_we_cant_be_friends.png": {
+      "sha256": "8dabe108e84a1266a67125c76562b628554e73e200f5eae33204f846a4f96a94",
+      "size": 30035
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/ad_la/theme_l_nicole_kidman.png": {
       "sha256": "7841180392329dc92d8d3aa671636f83c3c61c28ec26b4c5afb18d3949b96251",
@@ -126,6 +406,38 @@
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/ad_la/theme_s_nicole_kidman.png": {
       "sha256": "beb2679861bf4bb7afafd42c9cf5466a523b0f9374ce5b3a618d384b6ad4214e",
       "size": 2297
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_l_eternal_sunshine.png": {
+      "sha256": "1bec853f3c4eca8a01bc1f661286704042a61d55355030a354f5e6fd534754e2",
+      "size": 5543
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_l_hate_that_i.png": {
+      "sha256": "12f2887792ca235ab9c68a56a248d586b025027f2ed86b6996b60260fa9a4f50",
+      "size": 3706
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_l_petal.png": {
+      "sha256": "3da09d5314b4e5de9e0553214432088c9767fd1bac9558e5cbbf0b6d6f023fbf",
+      "size": 2480
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_l_we_cant_be_friends.png": {
+      "sha256": "113244e5d267a4de5310ee1e77cbac4ff4b9726e1454b7c0c20a2aeb0ab0ad13",
+      "size": 5688
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_s_eternal_sunshine.png": {
+      "sha256": "9642458d46d85cd0e07a7f387c0c38603618af974eff8c70d2c9e65693d28f43",
+      "size": 1272
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_s_hate_that_i.png": {
+      "sha256": "d6535620a1d631625137a5c1d9bc9075cf65498cddf46693415b4829f80eb727",
+      "size": 791
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_s_petal.png": {
+      "sha256": "c783f483e074e764e3e4fe046844e0bc2c298a9de88028b60f56af58b1c1c5fa",
+      "size": 655
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/theme/theme_s_we_cant_be_friends.png": {
+      "sha256": "b9a2ae82d22c1092c134e8f60b2e6591a469f387abf70f5f515dc6e535596d85",
+      "size": 1466
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/sounds/ad_la/nicole_kidman_verse_1.ogg": {
       "sha256": "5a19abbce0fbbdc801b680c3b0c88a184349a22afb234bf2e1e216c17125ea84",
@@ -151,41 +463,237 @@
       "sha256": "ce8503785c031c3c610b9bd065c3a7c3551e5fdc899b181796be7d0fc1fc8053",
       "size": 777433
     },
+    "cdn/offline.local/notices/2-mylobby_bg_stupid_song_l.png": {
+      "sha256": "2bc6e3a19db556cb17cc32028f8d84ecd0c911d5c6f582c0ac32de957796358d",
+      "size": 1443007
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_d.png": {
+      "sha256": "ba281428513a45e10630dbfe282c024b58860667b243272f2d5203b5fc7a2d3c",
+      "size": 156642
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_d_p.png": {
+      "sha256": "11669da80ead7d920e4ed61d761e03f47700e646baf397b5c03f8e5e79ffa319",
+      "size": 155470
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_r.png": {
+      "sha256": "a8bb76fa00e6c3f17270d5978e6ea6e8eeb4aaf0c3b389881cf2d30433a7647c",
+      "size": 116647
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_r_p.png": {
+      "sha256": "ca9085721275d669687bed9b09f2ef308c8b53ca9b277f0c61f9b0e37b72f205",
+      "size": 142300
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_v.png": {
+      "sha256": "8ff615f42114354b08a5c6e1dfd06f25395267fcb4859ffb31c7d765da0349d0",
+      "size": 152910
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_v_p.png": {
+      "sha256": "0a65edb7590279472816c6b5bbe151e1a8307dc0db8e8c4605a9fa95795e4598",
+      "size": 152939
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_d.png": {
+      "sha256": "5b332991c963e19350e52d1449c9093ed6855695f9a78392d4ef6ae42e5486cf",
+      "size": 24931
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_d_p.png": {
+      "sha256": "1ab3dbdcb27ca0238be9e62732acb9078ede450f7e0d2a1c1e09b0e7cb014c91",
+      "size": 25492
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_r.png": {
+      "sha256": "afb7812d209354058d2d680c874ddfd2509f68a2bb77a0e9cd3cfa864f7010dc",
+      "size": 21348
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_r_p.png": {
+      "sha256": "32981c9e3860b1cc37eb8dac040eebadf7277833b02fc3a77f6a93e43dc4ff6d",
+      "size": 25622
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_v.png": {
+      "sha256": "a79140a22e58191aaee89dc763a105c63909bfc2de4f354165c28429c13ca61b",
+      "size": 27104
+    },
+    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_v_p.png": {
+      "sha256": "5a230881ee5c7cdc550214b0e34421c2e97da65e658145749059d89121c567d7",
+      "size": 27526
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_d.png": {
+      "sha256": "ddc18b73f1fcf8e0cf842159baebaa769ad361e9f3d8ac0f49a5b209a9b4c7ae",
+      "size": 116485
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_d_p.png": {
+      "sha256": "bff5a4da0e082b06ab7f2102360784f07826c922d5276a6bee56cec6f0e59253",
+      "size": 132748
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_r.png": {
+      "sha256": "718d5995b1bbc98ca4897b3f7efde2a432cbbd362ee3bd3af2bd124301ec82cd",
+      "size": 112881
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_r_p.png": {
+      "sha256": "b578cb531bd229062370d4ec776aaed5082074d9e6c691cc5f764fa7b43ecd92",
+      "size": 132157
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_v.png": {
+      "sha256": "8592563a53acadb214d115cb51386e9ccf63b471d61d4eef02cc3586c34b5935",
+      "size": 103583
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_v_p.png": {
+      "sha256": "a9a89c9581b0008a00f8b713d8b3e042b380f10de7c70917c7b653854a681a54",
+      "size": 131552
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_d.png": {
+      "sha256": "5f275a19c7ad06ff0bd5d9793ff5565b3e71e02fcb55ce7980fc1faa5b1e94c5",
+      "size": 24457
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_d_p.png": {
+      "sha256": "9e312f2b67e2354f5bbdc482f553653092b3b1af452d7163947615f0932054ff",
+      "size": 25855
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_r.png": {
+      "sha256": "a70248bd742f73318e712f61e38e3fa9b33798dea377e458ef798b3f7387509a",
+      "size": 22126
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_r_p.png": {
+      "sha256": "c70df28ca8ca8351d4bdb8d952ddfda48b5d97359817045bdbf9508647aa213c",
+      "size": 25059
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_v.png": {
+      "sha256": "1f9ef325b9c2392ccaf34dbfbc54f6616e3adcd9232231994d7c08ac33f7a115",
+      "size": 22046
+    },
+    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_v_p.png": {
+      "sha256": "5cb753a88277864b4e8bbbb4bb5285817db09ac954d49d202d9cdb3e7d7c9ee6",
+      "size": 24888
+    },
+    "cdn/resources/images/emblem/emblem_olivia_rodrigo.png": {
+      "sha256": "4c635368144be5696927cedce9cf6b165dd350530f256c99d18936610a90fafa",
+      "size": 1813
+    },
+    "cdn/resources/images/empty_artist/c_l_the_cure_d_em.png": {
+      "sha256": "258805576d17667ff621076f07283d1a05ba401df2c1865bfc152b804120744b",
+      "size": 95249
+    },
+    "cdn/resources/images/empty_artist/c_l_the_cure_r_em.png": {
+      "sha256": "2bed04bec6ddbd9aa516e6fba2a027ab83b29a3521b00893a865c3ef455995e9",
+      "size": 90879
+    },
+    "cdn/resources/images/empty_artist/c_l_the_cure_v_em.png": {
+      "sha256": "bec2c6f70cc877c1a69dbc15b335cb01f5e3679c25792e4fbc1a571f0e8bfcc5",
+      "size": 86149
+    },
+    "cdn/resources/images/empty_artist/c_s_the_cure_d_em.png": {
+      "sha256": "84ccd670cc40d66609d77e54a79dcc6485b6e1128d6d0f77af9c41ce8d46f8b6",
+      "size": 20901
+    },
+    "cdn/resources/images/empty_artist/c_s_the_cure_r_em.png": {
+      "sha256": "97d1f11e561c0ee6fe850e91692e8c5d0571270114a14cfd817647bd4c1f26fb",
+      "size": 19326
+    },
+    "cdn/resources/images/empty_artist/c_s_the_cure_v_em.png": {
+      "sha256": "548cedf33e536a36cb7c60b8b4df002f834972a2b4f7235e9ca64db6fd6a17b6",
+      "size": 18830
+    },
+    "cdn/resources/images/music_background_image/olivia_rodrigo/ingame_bg_you_seem_pretty_sad_for_a_girl_so_in_love.png": {
+      "sha256": "f6d5ffa7daef464c1df3333f60fac12b8f6ab53be3ba1787d9be0e76d4b8d0b7",
+      "size": 1036857
+    },
+    "cdn/resources/images/my_lobby/mylobby_bg_stupid_song_l.png": {
+      "sha256": "2bc6e3a19db556cb17cc32028f8d84ecd0c911d5c6f582c0ac32de957796358d",
+      "size": 1443007
+    },
+    "cdn/resources/images/my_lobby/mylobby_bg_stupid_song_s.png": {
+      "sha256": "0334776709feb91a3fde3a29c686c518ba9974e81fb29a5a9c908e3004e7b2fb",
+      "size": 99474
+    },
+    "cdn/resources/images/my_lobby/mylobby_bg_the_cure_l.png": {
+      "sha256": "70f83c75f491d5922d87b4c8f363b8d663de1cb5c05a93c71e927ba75a64605d",
+      "size": 1544525
+    },
+    "cdn/resources/images/my_lobby/mylobby_bg_the_cure_s.png": {
+      "sha256": "6d530c39bd52cee597bbfdc75b5d9bba118df5fa09b8c6baef513866bb499c1a",
+      "size": 75696
+    },
+    "cdn/resources/images/profile/p_stupid_song_d.png": {
+      "sha256": "236b76975522bd1bfac163d9017f6f97894542718c20a67c4d91196c4c95584f",
+      "size": 36427
+    },
+    "cdn/resources/images/profile/p_stupid_song_r.png": {
+      "sha256": "dc48f5af860e7c7f4f8c16f6079ad3a72b27505688b0046e296e51bb08037f9e",
+      "size": 31093
+    },
+    "cdn/resources/images/profile/p_stupid_song_v.png": {
+      "sha256": "45da9b0c4e5da278ed692528f53a5b8435976aad36f5c14cf58d20f1ad72cdeb",
+      "size": 39023
+    },
+    "cdn/resources/images/profile/p_the_cure_d.png": {
+      "sha256": "e686f18546adfbc1332a30853b8af2ff5a69b19704f6e4d41927a19ca42d4e7e",
+      "size": 29384
+    },
+    "cdn/resources/images/profile/p_the_cure_r.png": {
+      "sha256": "a32e594accc7ddf843ed5869491725bf4b09bf5bdaf05bed2bdf2ffc58687e1d",
+      "size": 32428
+    },
+    "cdn/resources/images/profile/p_the_cure_v.png": {
+      "sha256": "3b3e5a6949801141af9764fdb55502ab3b930d6c1e0a5e635f4cc863e9f48e47",
+      "size": 31953
+    },
+    "cdn/resources/images/theme/theme_l_stupid_song.png": {
+      "sha256": "fc997f2a775ac8fabc57bd335f159ffd6da89e51885b916a9dac47e695d358fd",
+      "size": 4668
+    },
+    "cdn/resources/images/theme/theme_l_the_cure.png": {
+      "sha256": "c628813137cd786a14a50078cb56abe95c2f5680c4af994402aa0aff9fcdd9cf",
+      "size": 3197
+    },
+    "cdn/resources/images/theme/theme_s_stupid_song.png": {
+      "sha256": "03ad150c3fdfdad054196a493127bba1ab86ff0b2e42ed6013cc0f19d96b8e3e",
+      "size": 1183
+    },
+    "cdn/resources/images/theme/theme_s_the_cure.png": {
+      "sha256": "c59da228fb54ca83edc1be8f049a1098dab593bd765fee8eef6ed9197bbce183",
+      "size": 818
+    },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/40ae633dba7a72de4518a18ab90d2304.json.gz": {
+      "sha256": "e86368c74841d48a166f534bcd71bd96d95cbf804fdae3f131f83a1cd4bab31c",
+      "size": 11855
+    },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/581b79815be0431d270b44f41df33b33.json.gz": {
+      "sha256": "9558e8765618de2738ccb10a254e10d64d85d13025329f2cb61bf60b00f5d495",
+      "size": 20037
+    },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/5fdc7ea519ada0a11264cf1ce5f80b0c.json.gz": {
-      "sha256": "de82706bf26a694b1da5188a43194b6e934289a40d11b7361645b82a61803b85",
-      "size": 98072
+      "sha256": "93112e9618b7f0277e0e40321b5d8f8307db889ee55cfec885e214bd4b2748d2",
+      "size": 100865
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/61679da68b261b56452754c4c96c6e54.json.gz": {
-      "sha256": "d228f8d7af4e3cc7307bd8efc4ffa6663c22e65631faa32342de9034e22d13a5",
-      "size": 1165695
+      "sha256": "4bd32a83d8a1f14350c2e9664a9b4b4e82f1f925c1024c2a756d2496911b7629",
+      "size": 1181330
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/7a45caa553877380e43cd36b53819010.json.gz": {
       "sha256": "b12b8e8ed4628aa943739b60d20eb91b464fe2cf46fc947d91e1dff8b7e8a155",
       "size": 54635
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/a4770156ca086233060afde2919150ec.json.gz": {
-      "sha256": "2e36b6b3b904665717cea2a69c661fe42b5466b5f3cffc894f8fa39b7b946d35",
-      "size": 19895
+      "sha256": "e97a2adc0d133561ac6b62630b2c349bda62afcb87b9a6a4dd540d2422c5f034",
+      "size": 21541
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/d36f8e6bd927f0fbadc54ef8b5b0a291.json.gz": {
-      "sha256": "498db043d80ae0f932699ebd29a619d6afa2a0fe87b8966edf14684566c6452e",
-      "size": 4494827
+      "sha256": "1a95df80ccf6cec304a20f23832c25a7151ef0c5b09053fc79d128ca5a44d69f",
+      "size": 4503661
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/e96f48f7e48eeba47281baef462c2a6b.json.gz": {
-      "sha256": "26bdb59816155e1117e40849b14b3819fe2c771b59f76a60d0d7e12c5c612c59",
-      "size": 13469
+      "sha256": "119d25c8299b2cf21ab8b9d799e9ade70314b7e794d72167dd6af201179a9055",
+      "size": 13970
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/f08d94973ac63bd1b32002b63c174be1.json.gz": {
-      "sha256": "b9a229429ad3d3df9f7411e98a81d900c86200ddf28636ccb17fc36558d3a65f",
-      "size": 15528
+      "sha256": "e8a1fe0476a89c9e8ecea18c91dbbde0fe347d6f03c4fd201c18fcd9e3449223",
+      "size": 16619
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/f0bbf417fcef4eb31f5092898f0cc370.json.gz": {
-      "sha256": "fe4ec5ed57b8d06b0a8be6b633b6aefda69de44365631886148ec8095165a166",
-      "size": 39568
+      "sha256": "9acceb22915515787d351afc9ed6a152d0e06e4a088c799b77001c3cf3e5c4ae",
+      "size": 40550
     },
     "update-notices.json": {
-      "sha256": "ad9aeacf36e980a5f6172b38a2800c74e647da72e93e9c9118de7d647ebbbac7",
-      "size": 4493
+      "sha256": "092fce8266b1074f33be80afd8e3711b8e5220806be551c98879414527acf7c7",
+      "size": 12892
     }
   }
 }
