@@ -7,7 +7,7 @@
   },
   "ThemeData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f08d94973ac63bd1b32002b63c174be1.json.gz",
-   "version": 41
+   "version": 43
   },
   "LocaleData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d36f8e6bd927f0fbadc54ef8b5b0a291.json.gz",
@@ -23,7 +23,7 @@
   },
   "LobbyBgData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//40ae633dba7a72de4518a18ab90d2304.json.gz",
-   "version": 40
+   "version": 41
   },
   "CardInvenExpandStoreData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//185a3e70b2cfbf2f797ac54787d083cb.json.gz",
@@ -99,7 +99,7 @@
   },
   "URLs": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//61679da68b261b56452754c4c96c6e54.json.gz",
-   "version": 41
+   "version": 42
   },
   "RhythmPointStoreData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//344eec9346b10acca3eb4f1e7d2c52c1.json.gz",
@@ -123,7 +123,7 @@
   },
   "ProfileData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//a4770156ca086233060afde2919150ec.json.gz",
-   "version": 41
+   "version": 42
   },
   "FreePassRewardData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//1f2aaa254ce4c10da488e8684bd2d05a.json.gz",
@@ -135,11 +135,11 @@
   },
   "GroupData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e96f48f7e48eeba47281baef462c2a6b.json.gz",
-   "version": 39
+   "version": 40
   },
   "CardData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5fdc7ea519ada0a11264cf1ce5f80b0c.json.gz",
-   "version": 41
+   "version": 42
   },
   "CommonData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//85e145727cd8f6bac54c0923fdd0a3a6.json.gz",
@@ -175,7 +175,7 @@
   },
   "EventManagementData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//639a6e0d891742dc90f08deda405f9df.json.gz",
-   "version": 32
+   "version": 34
   },
   "ShareHashtagData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//6e2274fdcc1dbf2ebe32ab0e0ac1e2c5.json.gz",
@@ -211,7 +211,7 @@
   },
   "NpcData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4f02634b7a2a5e12a54d1efba6abd180.json.gz",
-   "version": 32
+   "version": 34
   },
   "WordFilterData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//581e0360147efb8c206ab754d7ec058f.json.gz",
@@ -251,7 +251,7 @@
   },
   "MusicData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//7a45caa553877380e43cd36b53819010.json.gz",
-   "version": 35
+   "version": 36
   },
   "ThemeTypeData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//1be9bbe59a7160dc5bbc8c618b9d64d7.json.gz",
@@ -263,11 +263,11 @@
   },
   "ArtistData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f0bbf417fcef4eb31f5092898f0cc370.json.gz",
-   "version": 39
+   "version": 40
   },
   "EventMissionData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d783717bf761627e29848ef1dc4149f3.json.gz",
-   "version": 32
+   "version": 34
   },
   "CardPackYearData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d8b0e817cd71950ca0b075bbe9c6249f.json.gz",
@@ -283,7 +283,7 @@
   },
   "LobbyBgStoreData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//581b79815be0431d270b44f41df33b33.json.gz",
-   "version": 40
+   "version": 41
   },
   "LeagueWeeklyRewardData": {
    "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//0368c50fd31e908562f19a42f96929fe.json.gz",

@@ -1,11 +1,11 @@
 {
-  "version": 2,
-  "generated_at": 1798020490188,
+  "version": 3,
+  "generated_at": 1798037220315,
   "cdn_url": "https://kesharrpm.github.io/the-superstar",
   "files": {
     "asset-context.json": {
-      "sha256": "16ddd9d452b75e0b98a5e001ee46776f71f3a18149a9ef91dac53aed2f496277",
-      "size": 14251
+      "sha256": "004d1430ec00ee3d62a1ff40b8d31b254991c00ebd6bd9caf639875e784bcf7c",
+      "size": 13942
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/album/ad_la/album_nicole_kidman_verse_1.png": {
       "sha256": "c0b11564c310ec076404684ae9d6b69f4f527e00143941e14989747a8d0495b9",
@@ -296,8 +296,12 @@
       "size": 3003
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/emblem/emblem_ariana_grande.png": {
-      "sha256": "7493a91db21f37eac3f15a2319dbf7c9910684de374ed7e71652ad2a6a68d9c4",
-      "size": 3481
+      "sha256": "1c561decce418a728f77bc6b2667f049094814e959fe3d69bb748273aec8694d",
+      "size": 10926
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/emblem/emblem_olivia_rodrigo.png": {
+      "sha256": "840475568ea8274a8574291791f1ac1d5396f0f99cd4d84f5cd784d358692cd1",
+      "size": 9263
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/empty_artist/c_l_petal_d_em.png": {
       "sha256": "87e30d1c667b1216ccc70e2ebb725699f4cf689cb0ec3aad709d6b7393c83fb8",
@@ -467,229 +471,57 @@
       "sha256": "2bc6e3a19db556cb17cc32028f8d84ecd0c911d5c6f582c0ac32de957796358d",
       "size": 1443007
     },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_d.png": {
-      "sha256": "ba281428513a45e10630dbfe282c024b58860667b243272f2d5203b5fc7a2d3c",
-      "size": 156642
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_d_p.png": {
-      "sha256": "11669da80ead7d920e4ed61d761e03f47700e646baf397b5c03f8e5e79ffa319",
-      "size": 155470
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_r.png": {
-      "sha256": "a8bb76fa00e6c3f17270d5978e6ea6e8eeb4aaf0c3b389881cf2d30433a7647c",
-      "size": 116647
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_r_p.png": {
-      "sha256": "ca9085721275d669687bed9b09f2ef308c8b53ca9b277f0c61f9b0e37b72f205",
-      "size": 142300
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_v.png": {
-      "sha256": "8ff615f42114354b08a5c6e1dfd06f25395267fcb4859ffb31c7d765da0349d0",
-      "size": 152910
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_l_stupid_song_v_p.png": {
-      "sha256": "0a65edb7590279472816c6b5bbe151e1a8307dc0db8e8c4605a9fa95795e4598",
-      "size": 152939
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_d.png": {
-      "sha256": "5b332991c963e19350e52d1449c9093ed6855695f9a78392d4ef6ae42e5486cf",
-      "size": 24931
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_d_p.png": {
-      "sha256": "1ab3dbdcb27ca0238be9e62732acb9078ede450f7e0d2a1c1e09b0e7cb014c91",
-      "size": 25492
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_r.png": {
-      "sha256": "afb7812d209354058d2d680c874ddfd2509f68a2bb77a0e9cd3cfa864f7010dc",
-      "size": 21348
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_r_p.png": {
-      "sha256": "32981c9e3860b1cc37eb8dac040eebadf7277833b02fc3a77f6a93e43dc4ff6d",
-      "size": 25622
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_v.png": {
-      "sha256": "a79140a22e58191aaee89dc763a105c63909bfc2de4f354165c28429c13ca61b",
-      "size": 27104
-    },
-    "cdn/resources/images/card/olivia_rodrigo/stupid_song/c_s_stupid_song_v_p.png": {
-      "sha256": "5a230881ee5c7cdc550214b0e34421c2e97da65e658145749059d89121c567d7",
-      "size": 27526
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_d.png": {
-      "sha256": "ddc18b73f1fcf8e0cf842159baebaa769ad361e9f3d8ac0f49a5b209a9b4c7ae",
-      "size": 116485
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_d_p.png": {
-      "sha256": "bff5a4da0e082b06ab7f2102360784f07826c922d5276a6bee56cec6f0e59253",
-      "size": 132748
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_r.png": {
-      "sha256": "718d5995b1bbc98ca4897b3f7efde2a432cbbd362ee3bd3af2bd124301ec82cd",
-      "size": 112881
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_r_p.png": {
-      "sha256": "b578cb531bd229062370d4ec776aaed5082074d9e6c691cc5f764fa7b43ecd92",
-      "size": 132157
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_v.png": {
-      "sha256": "8592563a53acadb214d115cb51386e9ccf63b471d61d4eef02cc3586c34b5935",
-      "size": 103583
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_l_the_cure_v_p.png": {
-      "sha256": "a9a89c9581b0008a00f8b713d8b3e042b380f10de7c70917c7b653854a681a54",
-      "size": 131552
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_d.png": {
-      "sha256": "5f275a19c7ad06ff0bd5d9793ff5565b3e71e02fcb55ce7980fc1faa5b1e94c5",
-      "size": 24457
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_d_p.png": {
-      "sha256": "9e312f2b67e2354f5bbdc482f553653092b3b1af452d7163947615f0932054ff",
-      "size": 25855
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_r.png": {
-      "sha256": "a70248bd742f73318e712f61e38e3fa9b33798dea377e458ef798b3f7387509a",
-      "size": 22126
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_r_p.png": {
-      "sha256": "c70df28ca8ca8351d4bdb8d952ddfda48b5d97359817045bdbf9508647aa213c",
-      "size": 25059
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_v.png": {
-      "sha256": "1f9ef325b9c2392ccaf34dbfbc54f6616e3adcd9232231994d7c08ac33f7a115",
-      "size": 22046
-    },
-    "cdn/resources/images/card/olivia_rodrigo/the_cure/c_s_the_cure_v_p.png": {
-      "sha256": "5cb753a88277864b4e8bbbb4bb5285817db09ac954d49d202d9cdb3e7d7c9ee6",
-      "size": 24888
-    },
-    "cdn/resources/images/emblem/emblem_olivia_rodrigo.png": {
-      "sha256": "4c635368144be5696927cedce9cf6b165dd350530f256c99d18936610a90fafa",
-      "size": 1813
-    },
-    "cdn/resources/images/empty_artist/c_l_the_cure_d_em.png": {
-      "sha256": "258805576d17667ff621076f07283d1a05ba401df2c1865bfc152b804120744b",
-      "size": 95249
-    },
-    "cdn/resources/images/empty_artist/c_l_the_cure_r_em.png": {
-      "sha256": "2bed04bec6ddbd9aa516e6fba2a027ab83b29a3521b00893a865c3ef455995e9",
-      "size": 90879
-    },
-    "cdn/resources/images/empty_artist/c_l_the_cure_v_em.png": {
-      "sha256": "bec2c6f70cc877c1a69dbc15b335cb01f5e3679c25792e4fbc1a571f0e8bfcc5",
-      "size": 86149
-    },
-    "cdn/resources/images/empty_artist/c_s_the_cure_d_em.png": {
-      "sha256": "84ccd670cc40d66609d77e54a79dcc6485b6e1128d6d0f77af9c41ce8d46f8b6",
-      "size": 20901
-    },
-    "cdn/resources/images/empty_artist/c_s_the_cure_r_em.png": {
-      "sha256": "97d1f11e561c0ee6fe850e91692e8c5d0571270114a14cfd817647bd4c1f26fb",
-      "size": 19326
-    },
-    "cdn/resources/images/empty_artist/c_s_the_cure_v_em.png": {
-      "sha256": "548cedf33e536a36cb7c60b8b4df002f834972a2b4f7235e9ca64db6fd6a17b6",
-      "size": 18830
-    },
-    "cdn/resources/images/music_background_image/olivia_rodrigo/ingame_bg_you_seem_pretty_sad_for_a_girl_so_in_love.png": {
-      "sha256": "f6d5ffa7daef464c1df3333f60fac12b8f6ab53be3ba1787d9be0e76d4b8d0b7",
-      "size": 1036857
-    },
-    "cdn/resources/images/my_lobby/mylobby_bg_stupid_song_l.png": {
-      "sha256": "2bc6e3a19db556cb17cc32028f8d84ecd0c911d5c6f582c0ac32de957796358d",
-      "size": 1443007
-    },
-    "cdn/resources/images/my_lobby/mylobby_bg_stupid_song_s.png": {
-      "sha256": "0334776709feb91a3fde3a29c686c518ba9974e81fb29a5a9c908e3004e7b2fb",
-      "size": 99474
-    },
-    "cdn/resources/images/my_lobby/mylobby_bg_the_cure_l.png": {
-      "sha256": "70f83c75f491d5922d87b4c8f363b8d663de1cb5c05a93c71e927ba75a64605d",
-      "size": 1544525
-    },
-    "cdn/resources/images/my_lobby/mylobby_bg_the_cure_s.png": {
-      "sha256": "6d530c39bd52cee597bbfdc75b5d9bba118df5fa09b8c6baef513866bb499c1a",
-      "size": 75696
-    },
-    "cdn/resources/images/profile/p_stupid_song_d.png": {
-      "sha256": "236b76975522bd1bfac163d9017f6f97894542718c20a67c4d91196c4c95584f",
-      "size": 36427
-    },
-    "cdn/resources/images/profile/p_stupid_song_r.png": {
-      "sha256": "dc48f5af860e7c7f4f8c16f6079ad3a72b27505688b0046e296e51bb08037f9e",
-      "size": 31093
-    },
-    "cdn/resources/images/profile/p_stupid_song_v.png": {
-      "sha256": "45da9b0c4e5da278ed692528f53a5b8435976aad36f5c14cf58d20f1ad72cdeb",
-      "size": 39023
-    },
-    "cdn/resources/images/profile/p_the_cure_d.png": {
-      "sha256": "e686f18546adfbc1332a30853b8af2ff5a69b19704f6e4d41927a19ca42d4e7e",
-      "size": 29384
-    },
-    "cdn/resources/images/profile/p_the_cure_r.png": {
-      "sha256": "a32e594accc7ddf843ed5869491725bf4b09bf5bdaf05bed2bdf2ffc58687e1d",
-      "size": 32428
-    },
-    "cdn/resources/images/profile/p_the_cure_v.png": {
-      "sha256": "3b3e5a6949801141af9764fdb55502ab3b930d6c1e0a5e635f4cc863e9f48e47",
-      "size": 31953
-    },
-    "cdn/resources/images/theme/theme_l_stupid_song.png": {
-      "sha256": "fc997f2a775ac8fabc57bd335f159ffd6da89e51885b916a9dac47e695d358fd",
-      "size": 4668
-    },
-    "cdn/resources/images/theme/theme_l_the_cure.png": {
-      "sha256": "c628813137cd786a14a50078cb56abe95c2f5680c4af994402aa0aff9fcdd9cf",
-      "size": 3197
-    },
-    "cdn/resources/images/theme/theme_s_stupid_song.png": {
-      "sha256": "03ad150c3fdfdad054196a493127bba1ab86ff0b2e42ed6013cc0f19d96b8e3e",
-      "size": 1183
-    },
-    "cdn/resources/images/theme/theme_s_the_cure.png": {
-      "sha256": "c59da228fb54ca83edc1be8f049a1098dab593bd765fee8eef6ed9197bbce183",
-      "size": 818
-    },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/40ae633dba7a72de4518a18ab90d2304.json.gz": {
-      "sha256": "e86368c74841d48a166f534bcd71bd96d95cbf804fdae3f131f83a1cd4bab31c",
-      "size": 11855
+      "sha256": "0f4d749d1e9b05222a45df05a5d0f3d51cf020bcc7fc67eb414fb40f23e3de8a",
+      "size": 9141
+    },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/4f02634b7a2a5e12a54d1efba6abd180.json.gz": {
+      "sha256": "4f8864d8a6c1dbb8a339d3cba0432a806208ec1dd5183aa5508d5ab26eda6772",
+      "size": 1996
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/581b79815be0431d270b44f41df33b33.json.gz": {
-      "sha256": "9558e8765618de2738ccb10a254e10d64d85d13025329f2cb61bf60b00f5d495",
-      "size": 20037
+      "sha256": "04db995339d2aa980da1fa5d7f38a9e091d0afd9a01f9ca0440c649ebfd4dbfd",
+      "size": 15300
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/5fdc7ea519ada0a11264cf1ce5f80b0c.json.gz": {
-      "sha256": "93112e9618b7f0277e0e40321b5d8f8307db889ee55cfec885e214bd4b2748d2",
-      "size": 100865
+      "sha256": "0601c2452f792bf28ebd1116561cee411e7d6586c6e473e4cf97c5304a81ff48",
+      "size": 84750
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/61679da68b261b56452754c4c96c6e54.json.gz": {
-      "sha256": "4bd32a83d8a1f14350c2e9664a9b4b4e82f1f925c1024c2a756d2496911b7629",
-      "size": 1181330
+      "sha256": "8877cfec7657da293b763c798e933769f27cb80fa4c9dc632c5660ae2e08e2c8",
+      "size": 1159514
+    },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/639a6e0d891742dc90f08deda405f9df.json.gz": {
+      "sha256": "918faaf0051f95f92b9654fe37b19f5bc0aa3994df98a46a70f9e1d18cbf4e4c",
+      "size": 19076
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/7a45caa553877380e43cd36b53819010.json.gz": {
-      "sha256": "b12b8e8ed4628aa943739b60d20eb91b464fe2cf46fc947d91e1dff8b7e8a155",
-      "size": 54635
+      "sha256": "3d153a37d90a8f14fcf86f2a917c8b177dd5d0a5e78d3a458c849aed5b30ea02",
+      "size": 42840
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/a4770156ca086233060afde2919150ec.json.gz": {
-      "sha256": "e97a2adc0d133561ac6b62630b2c349bda62afcb87b9a6a4dd540d2422c5f034",
-      "size": 21541
+      "sha256": "218620498e750da4dfcfe7ef556a572df4b5bf0bd5c6108fa125e7b5227cc973",
+      "size": 17809
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/d36f8e6bd927f0fbadc54ef8b5b0a291.json.gz": {
       "sha256": "1a95df80ccf6cec304a20f23832c25a7151ef0c5b09053fc79d128ca5a44d69f",
       "size": 4503661
     },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/d783717bf761627e29848ef1dc4149f3.json.gz": {
+      "sha256": "3ef8c859107242f486cd5ac2dbea7212048a2d31a589e3ec1f86871789c3e15d",
+      "size": 301722
+    },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/e96f48f7e48eeba47281baef462c2a6b.json.gz": {
-      "sha256": "119d25c8299b2cf21ab8b9d799e9ade70314b7e794d72167dd6af201179a9055",
-      "size": 13970
+      "sha256": "627dbb5378c3373d7148f3cf56b7e6ed085aca28f43e50611d05a4038c19e3cc",
+      "size": 11064
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/f08d94973ac63bd1b32002b63c174be1.json.gz": {
-      "sha256": "e8a1fe0476a89c9e8ecea18c91dbbde0fe347d6f03c4fd201c18fcd9e3449223",
-      "size": 16619
+      "sha256": "4fb9937007ad886edc05b5bb2ca8cdbd28585a9c03f84754c656f4069085d18b",
+      "size": 14343
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/f0bbf417fcef4eb31f5092898f0cc370.json.gz": {
-      "sha256": "9acceb22915515787d351afc9ed6a152d0e06e4a088c799b77001c3cf3e5c4ae",
-      "size": 40550
+      "sha256": "12b63f675de0d3d01e9923a904649cacf951bac953ca647b3760e6f4fdf88345",
+      "size": 32753
     },
     "update-notices.json": {
       "sha256": "092fce8266b1074f33be80afd8e3711b8e5220806be551c98879414527acf7c7",
