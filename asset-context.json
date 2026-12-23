@@ -1,309 +1,309 @@
 {
- "version": 143,
- "context": {
-  "ArenaRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3574fd8b313b85c88dc5685af8e7667c.json.gz",
-   "version": 1032
-  },
-  "ThemeData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f08d94973ac63bd1b32002b63c174be1.json.gz",
-   "version": 43
-  },
-  "LocaleData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d36f8e6bd927f0fbadc54ef8b5b0a291.json.gz",
-   "version": 41
-  },
-  "MusicBattleCommonData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//fe10d65d830c3af836b4c019482788bd.json.gz",
-   "version": 32
-  },
-  "PlaytimeAttendanceData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d616ff4ad1636d4ca05e3eafe1690910.json.gz",
-   "version": 32
-  },
-  "LobbyBgData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//40ae633dba7a72de4518a18ab90d2304.json.gz",
-   "version": 41
-  },
-  "CardInvenExpandStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//185a3e70b2cfbf2f797ac54787d083cb.json.gz",
-   "version": 32
-  },
-  "CardGotchaData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//bb0a9627cacc454b9cbf2bb055f7b581.json.gz",
-   "version": 1032
-  },
-  "DiamondStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5e6b4eedef74d83c93c73a9d149baf6a.json.gz",
-   "version": 1032
-  },
-  "MissionDetailData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//c3502798069a496c3c4fa76574e3c60a.json.gz",
-   "version": 32
-  },
-  "PremiumPassRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e557b498695b05d1271d736c98eb6408.json.gz",
-   "version": 32
-  },
-  "AttendanceManagementData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3ca4ce1edf87d629df67b9e47bd40e79.json.gz",
-   "version": 1032
-  },
-  "PointRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//31b90d1d3af3cbfb11f9d8bb705a2021.json.gz",
-   "version": 32
-  },
-  "HeadphoneStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//c4d0b4b48881ea56d5c267d17559d611.json.gz",
-   "version": 1032
-  },
-  "SelectCardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//cdcc9af0f873eec2eb0dff1e36638849.json.gz",
-   "version": 32
-  },
-  "DalcomStageRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//072106aee534c79f255869b2012b2252.json.gz",
-   "version": 32
-  },
-  "AttendanceConsecutiveData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//9c874370ee8d88be65c1879d541bddae.json.gz",
-   "version": 32
-  },
-  "EventAttendanceData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//84b8b4798a356fecf7de8d043b286f1e.json.gz",
-   "version": 32
-  },
-  "MyRecordData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d494edab53ba05680236fb9797d0193f.json.gz",
-   "version": 32
-  },
-  "StarPassStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//0e73313d061f74b196cf68394fa6b812.json.gz",
-   "version": 1032
-  },
-  "MusicBattleRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//fd8055940c716a20e812f81d2d7da7f6.json.gz",
-   "version": 32
-  },
-  "PrismData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3d7ebe0d6e56fdaccdbc67b6df95a44a.json.gz",
-   "version": 32
-  },
-  "CdnAddress": {
-   "file": "http://res.qmtt.punchbox.info/version/real/asset//",
-   "version": 1
-  },
-  "CardGradeBonusData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4536811fa003367ccc320fdb1a9156f5.json.gz",
-   "version": 32
-  },
-  "URLs": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//61679da68b261b56452754c4c96c6e54.json.gz",
-   "version": 42
-  },
-  "RhythmPointStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//344eec9346b10acca3eb4f1e7d2c52c1.json.gz",
-   "version": 32
-  },
-  "StoreHomeData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//98081892708bab3b3f3f79c1bdaadf9e.json.gz",
-   "version": 1032
-  },
-  "CardSellData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f59020624f1b21abf4c91434ed634dd4.json.gz",
-   "version": 32
-  },
-  "StoreMenuData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//222bb29709b917a46757787d2958a32d.json.gz",
-   "version": 1032
-  },
-  "LocalNoticeData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e5b6ff2667f709b4c44d4672be352137.json.gz",
-   "version": 32
-  },
-  "ProfileData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//a4770156ca086233060afde2919150ec.json.gz",
-   "version": 42
-  },
-  "FreePassRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//1f2aaa254ce4c10da488e8684bd2d05a.json.gz",
-   "version": 32
-  },
-  "SpecialStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//eab0c4e5f0e206d26563035998b0d26c.json.gz",
-   "version": 32
-  },
-  "GroupData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e96f48f7e48eeba47281baef462c2a6b.json.gz",
-   "version": 40
-  },
-  "CardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5fdc7ea519ada0a11264cf1ce5f80b0c.json.gz",
-   "version": 42
-  },
-  "CommonData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//85e145727cd8f6bac54c0923fdd0a3a6.json.gz",
-   "version": 32
-  },
-  "ExtraResourceData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//efbcf6cef6b4542e212bdae9ff35f9f3.json.gz",
-   "version": 32
-  },
-  "CollectEventData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3878da058f94d9c3d9725b422570d87b.json.gz",
-   "version": 32
-  },
-  "CashPurchaseEventData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//033b991f1c651335b3e675c55ed4ab11.json.gz",
-   "version": 32
-  },
-  "CollectionPointData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//714696772f33fed68f39cad6afb430dd.json.gz",
-   "version": 32
-  },
-  "RecommendStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5885f9873ada481f0515173b590d9dcb.json.gz",
-   "version": 1032
-  },
-  "PopupStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//aa1f3642f1dfb95574cbca35850ac67b.json.gz",
-   "version": 1032
-  },
-  "CardStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//40b0bdd4ed4ac83bef75efb03833c42e.json.gz",
-   "version": 32
-  },
-  "EventManagementData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//639a6e0d891742dc90f08deda405f9df.json.gz",
-   "version": 34
-  },
-  "ShareHashtagData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//6e2274fdcc1dbf2ebe32ab0e0ac1e2c5.json.gz",
-   "version": 32
-  },
-  "StarPassData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4d3e26eada8267d5bf3c7b0c27d9a6e9.json.gz",
-   "version": 32
-  },
-  "AttendanceData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4b17f4891119990f46594d057abfb1d4.json.gz",
-   "version": 32
-  },
-  "ComebackAttendanceData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//27a8160bf8fb090fa95f77614a5338a1.json.gz",
-   "version": 32
-  },
-  "CardIntensifyData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//25f972d0e05a227924db85dc6e1b33e6.json.gz",
-   "version": 32
-  },
-  "SpecialUserData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//777e58ac994065d0019f0fe51a44132d.json.gz",
-   "version": 32
-  },
-  "CollectionAchievementData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//bcf88e4fa6304bfc5923ba5a066fd61d.json.gz",
-   "version": 32
-  },
-  "MusicBattleSeasonData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//8d3b0b8157bb90af8269b48c1eeb27c7.json.gz",
-   "version": 32
-  },
-  "NpcData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4f02634b7a2a5e12a54d1efba6abd180.json.gz",
-   "version": 34
-  },
-  "WordFilterData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//581e0360147efb8c206ab754d7ec058f.json.gz",
-   "version": 32
-  },
-  "LanguageData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//7dddd3471be8a01c1894d5885427d4ae.json.gz",
-   "version": 32
-  },
-  "LeagueWeeklyInfoData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//86928b79549abc6b7aea51d5b5d88048.json.gz",
-   "version": 32
-  },
-  "DalcomStageMusicData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e93d59613ac11bc8c867c3fccadd128a.json.gz",
-   "version": 1032
-  },
-  "InputCharRangeData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//49919847da10bf88fe89e61bad10d5dc.json.gz",
-   "version": 32
-  },
-  "WorldRecordData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3009412047dc48e331ac6583a5e8cb26.json.gz",
-   "version": 32
-  },
-  "EventSelectCardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5711c31a7ad8c39b6cca77ea855dd44b.json.gz",
-   "version": 32
-  },
-  "GameConfigData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//25b336f27cbb4830440c952ecd4a001f.json.gz",
-   "version": 1032
-  },
-  "MissionData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//14648f143a0e15e1616264f864a2af54.json.gz",
-   "version": 32
-  },
-  "MusicData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//7a45caa553877380e43cd36b53819010.json.gz",
-   "version": 36
-  },
-  "ThemeTypeData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//1be9bbe59a7160dc5bbc8c618b9d64d7.json.gz",
-   "version": 32
-  },
-  "IntensifyEventData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//7b40afda5d9d99c46b732ad788c31668.json.gz",
-   "version": 1032
-  },
-  "ArtistData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f0bbf417fcef4eb31f5092898f0cc370.json.gz",
-   "version": 40
-  },
-  "EventMissionData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d783717bf761627e29848ef1dc4149f3.json.gz",
-   "version": 34
-  },
-  "CardPackYearData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d8b0e817cd71950ca0b075bbe9c6249f.json.gz",
-   "version": 32
-  },
-  "HelpData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//8f8534d18a113ca61ef162d899ec4229.json.gz",
-   "version": 32
-  },
-  "CardBalanceData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//c75ab665ddd900b7db1d869d98996ff3.json.gz",
-   "version": 32
-  },
-  "LobbyBgStoreData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//581b79815be0431d270b44f41df33b33.json.gz",
-   "version": 41
-  },
-  "LeagueWeeklyRewardData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//0368c50fd31e908562f19a42f96929fe.json.gz",
-   "version": 32
-  },
-  "MembershipData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//145dfba0b06202e787a7f6700edef9d6.json.gz",
-   "version": 1032
-  },
-  "LocalePopupData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//48865269d69f1b6502505241141d6c9f.json.gz",
-   "version": 32
-  },
-  "ArenaInfoData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//64c7e3e9c2cdebfb3c8ef4b872eca8fd.json.gz",
-   "version": 1032
-  },
-  "PassMissionData": {
-   "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d76330668a115e467584890519fe4086.json.gz",
-   "version": 32
+  "version": 141,
+  "context": {
+    "ArenaRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3574fd8b313b85c88dc5685af8e7667c.json.gz",
+      "version": 1032
+    },
+    "ThemeData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f08d94973ac63bd1b32002b63c174be1.json.gz",
+      "version": 43
+    },
+    "LocaleData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//19dfca94bed7af3eef8484e587d66663.json.gz",
+      "version": 41
+    },
+    "MusicBattleCommonData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//fe10d65d830c3af836b4c019482788bd.json.gz",
+      "version": 32
+    },
+    "PlaytimeAttendanceData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d616ff4ad1636d4ca05e3eafe1690910.json.gz",
+      "version": 32
+    },
+    "LobbyBgData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//40ae633dba7a72de4518a18ab90d2304.json.gz",
+      "version": 41
+    },
+    "CardInvenExpandStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//185a3e70b2cfbf2f797ac54787d083cb.json.gz",
+      "version": 32
+    },
+    "CardGotchaData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//bb0a9627cacc454b9cbf2bb055f7b581.json.gz",
+      "version": 1032
+    },
+    "DiamondStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5e6b4eedef74d83c93c73a9d149baf6a.json.gz",
+      "version": 1032
+    },
+    "MissionDetailData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//c3502798069a496c3c4fa76574e3c60a.json.gz",
+      "version": 32
+    },
+    "PremiumPassRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e557b498695b05d1271d736c98eb6408.json.gz",
+      "version": 32
+    },
+    "AttendanceManagementData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3ca4ce1edf87d629df67b9e47bd40e79.json.gz",
+      "version": 1032
+    },
+    "PointRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//31b90d1d3af3cbfb11f9d8bb705a2021.json.gz",
+      "version": 32
+    },
+    "HeadphoneStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//c4d0b4b48881ea56d5c267d17559d611.json.gz",
+      "version": 1032
+    },
+    "SelectCardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//cdcc9af0f873eec2eb0dff1e36638849.json.gz",
+      "version": 32
+    },
+    "DalcomStageRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//072106aee534c79f255869b2012b2252.json.gz",
+      "version": 32
+    },
+    "AttendanceConsecutiveData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//9c874370ee8d88be65c1879d541bddae.json.gz",
+      "version": 32
+    },
+    "EventAttendanceData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//84b8b4798a356fecf7de8d043b286f1e.json.gz",
+      "version": 32
+    },
+    "MyRecordData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d494edab53ba05680236fb9797d0193f.json.gz",
+      "version": 32
+    },
+    "StarPassStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//0e73313d061f74b196cf68394fa6b812.json.gz",
+      "version": 1032
+    },
+    "MusicBattleRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//fd8055940c716a20e812f81d2d7da7f6.json.gz",
+      "version": 32
+    },
+    "PrismData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3d7ebe0d6e56fdaccdbc67b6df95a44a.json.gz",
+      "version": 32
+    },
+    "CdnAddress": {
+      "file": "http://res.qmtt.punchbox.info/version/real/asset//",
+      "version": 1
+    },
+    "CardGradeBonusData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4536811fa003367ccc320fdb1a9156f5.json.gz",
+      "version": 32
+    },
+    "URLs": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//625068dbec8bb8e418a3bd1a79c8f6ff.json.gz",
+      "version": 43
+    },
+    "RhythmPointStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//344eec9346b10acca3eb4f1e7d2c52c1.json.gz",
+      "version": 32
+    },
+    "StoreHomeData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//98081892708bab3b3f3f79c1bdaadf9e.json.gz",
+      "version": 1032
+    },
+    "CardSellData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f59020624f1b21abf4c91434ed634dd4.json.gz",
+      "version": 32
+    },
+    "StoreMenuData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//222bb29709b917a46757787d2958a32d.json.gz",
+      "version": 1032
+    },
+    "LocalNoticeData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e5b6ff2667f709b4c44d4672be352137.json.gz",
+      "version": 32
+    },
+    "ProfileData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//a4770156ca086233060afde2919150ec.json.gz",
+      "version": 42
+    },
+    "FreePassRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//1f2aaa254ce4c10da488e8684bd2d05a.json.gz",
+      "version": 32
+    },
+    "SpecialStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//eab0c4e5f0e206d26563035998b0d26c.json.gz",
+      "version": 32
+    },
+    "GroupData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e96f48f7e48eeba47281baef462c2a6b.json.gz",
+      "version": 40
+    },
+    "CardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5fdc7ea519ada0a11264cf1ce5f80b0c.json.gz",
+      "version": 42
+    },
+    "CommonData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//85e145727cd8f6bac54c0923fdd0a3a6.json.gz",
+      "version": 32
+    },
+    "ExtraResourceData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//efbcf6cef6b4542e212bdae9ff35f9f3.json.gz",
+      "version": 32
+    },
+    "CollectEventData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3878da058f94d9c3d9725b422570d87b.json.gz",
+      "version": 32
+    },
+    "CashPurchaseEventData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//033b991f1c651335b3e675c55ed4ab11.json.gz",
+      "version": 32
+    },
+    "CollectionPointData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//714696772f33fed68f39cad6afb430dd.json.gz",
+      "version": 32
+    },
+    "RecommendStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5885f9873ada481f0515173b590d9dcb.json.gz",
+      "version": 1032
+    },
+    "PopupStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//aa1f3642f1dfb95574cbca35850ac67b.json.gz",
+      "version": 1032
+    },
+    "CardStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//40b0bdd4ed4ac83bef75efb03833c42e.json.gz",
+      "version": 32
+    },
+    "EventManagementData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//639a6e0d891742dc90f08deda405f9df.json.gz",
+      "version": 34
+    },
+    "ShareHashtagData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//6e2274fdcc1dbf2ebe32ab0e0ac1e2c5.json.gz",
+      "version": 32
+    },
+    "StarPassData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4d3e26eada8267d5bf3c7b0c27d9a6e9.json.gz",
+      "version": 32
+    },
+    "AttendanceData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4b17f4891119990f46594d057abfb1d4.json.gz",
+      "version": 32
+    },
+    "ComebackAttendanceData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//27a8160bf8fb090fa95f77614a5338a1.json.gz",
+      "version": 32
+    },
+    "CardIntensifyData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//25f972d0e05a227924db85dc6e1b33e6.json.gz",
+      "version": 32
+    },
+    "SpecialUserData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//777e58ac994065d0019f0fe51a44132d.json.gz",
+      "version": 32
+    },
+    "CollectionAchievementData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//bcf88e4fa6304bfc5923ba5a066fd61d.json.gz",
+      "version": 32
+    },
+    "MusicBattleSeasonData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//8d3b0b8157bb90af8269b48c1eeb27c7.json.gz",
+      "version": 32
+    },
+    "NpcData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//4f02634b7a2a5e12a54d1efba6abd180.json.gz",
+      "version": 34
+    },
+    "WordFilterData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//581e0360147efb8c206ab754d7ec058f.json.gz",
+      "version": 32
+    },
+    "LanguageData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//7dddd3471be8a01c1894d5885427d4ae.json.gz",
+      "version": 32
+    },
+    "LeagueWeeklyInfoData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//86928b79549abc6b7aea51d5b5d88048.json.gz",
+      "version": 32
+    },
+    "DalcomStageMusicData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//e93d59613ac11bc8c867c3fccadd128a.json.gz",
+      "version": 1032
+    },
+    "InputCharRangeData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//49919847da10bf88fe89e61bad10d5dc.json.gz",
+      "version": 32
+    },
+    "WorldRecordData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//3009412047dc48e331ac6583a5e8cb26.json.gz",
+      "version": 32
+    },
+    "EventSelectCardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//5711c31a7ad8c39b6cca77ea855dd44b.json.gz",
+      "version": 32
+    },
+    "GameConfigData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//25b336f27cbb4830440c952ecd4a001f.json.gz",
+      "version": 1032
+    },
+    "MissionData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//14648f143a0e15e1616264f864a2af54.json.gz",
+      "version": 32
+    },
+    "MusicData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f94db270fbfb27c0b8ab75ed07c72596.json.gz",
+      "version": 37
+    },
+    "ThemeTypeData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//1be9bbe59a7160dc5bbc8c618b9d64d7.json.gz",
+      "version": 32
+    },
+    "IntensifyEventData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//7b40afda5d9d99c46b732ad788c31668.json.gz",
+      "version": 1032
+    },
+    "ArtistData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//f0bbf417fcef4eb31f5092898f0cc370.json.gz",
+      "version": 40
+    },
+    "EventMissionData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d783717bf761627e29848ef1dc4149f3.json.gz",
+      "version": 34
+    },
+    "CardPackYearData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d8b0e817cd71950ca0b075bbe9c6249f.json.gz",
+      "version": 32
+    },
+    "HelpData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//8f8534d18a113ca61ef162d899ec4229.json.gz",
+      "version": 32
+    },
+    "CardBalanceData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//c75ab665ddd900b7db1d869d98996ff3.json.gz",
+      "version": 32
+    },
+    "LobbyBgStoreData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//581b79815be0431d270b44f41df33b33.json.gz",
+      "version": 41
+    },
+    "LeagueWeeklyRewardData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//0368c50fd31e908562f19a42f96929fe.json.gz",
+      "version": 32
+    },
+    "MembershipData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//145dfba0b06202e787a7f6700edef9d6.json.gz",
+      "version": 1032
+    },
+    "LocalePopupData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//48865269d69f1b6502505241141d6c9f.json.gz",
+      "version": 32
+    },
+    "ArenaInfoData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//64c7e3e9c2cdebfb3c8ef4b872eca8fd.json.gz",
+      "version": 1032
+    },
+    "PassMissionData": {
+      "file": "https://s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset//d76330668a115e467584890519fe4086.json.gz",
+      "version": 32
+    }
   }
- }
 }

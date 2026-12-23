@@ -1,11 +1,11 @@
 {
-  "version": 4,
+  "version": 6,
   "generated_at": 1798037366264,
   "cdn_url": "https://kesharrpm.github.io/the-superstar",
   "files": {
     "asset-context.json": {
-      "sha256": "004d1430ec00ee3d62a1ff40b8d31b254991c00ebd6bd9caf639875e784bcf7c",
-      "size": 13942
+      "sha256": "09fcbab683dd4fcfbf9835240c727e7cb068ebb7a1a43704810b4b63da301d4e",
+      "size": 14705
     },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/images/album/ad_la/album_nicole_kidman_verse_1.png": {
       "sha256": "c0b11564c310ec076404684ae9d6b69f4f527e00143941e14989747a8d0495b9",
@@ -443,6 +443,18 @@
       "sha256": "b9a2ae82d22c1092c134e8f60b2e6591a469f387abf70f5f515dc6e535596d85",
       "size": 1466
     },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/sounds/ad_la/ain_t_in_l_a.ogg": {
+      "sha256": "3d7fe1b2b35b88413ce748dd195d5cfbf86e950d060be0a11c1b43cf5e4319c9",
+      "size": 2266834
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/sounds/ad_la/ain_t_in_l_a_hard.seq": {
+      "sha256": "4852c55968138d77acc22ba16a0899a4b112422fdc8561611d6712fe1a2c7a4b",
+      "size": 19232
+    },
+    "cdn/dsn8xv3xpq5po.cloudfront.net/resources/sounds/ad_la/ain_t_in_l_a_preview.ogg": {
+      "sha256": "297e1788530f5344dfbf82213a35665065d2afcb07ca871b8bc2539334dbc364",
+      "size": 228926
+    },
     "cdn/dsn8xv3xpq5po.cloudfront.net/resources/sounds/ad_la/nicole_kidman_verse_1.ogg": {
       "sha256": "5a19abbce0fbbdc801b680c3b0c88a184349a22afb234bf2e1e216c17125ea84",
       "size": 3503029
@@ -471,6 +483,10 @@
       "sha256": "2bc6e3a19db556cb17cc32028f8d84ecd0c911d5c6f582c0ac32de957796358d",
       "size": 1443007
     },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/19dfca94bed7af3eef8484e587d66663.json.gz": {
+      "sha256": "23b761c77bdbda4855ed852d565127c49a6b2b33a47ea5084ee047e0af0935d1",
+      "size": 4411246
+    },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/40ae633dba7a72de4518a18ab90d2304.json.gz": {
       "sha256": "0f4d749d1e9b05222a45df05a5d0f3d51cf020bcc7fc67eb414fb40f23e3de8a",
       "size": 9141
@@ -487,25 +503,17 @@
       "sha256": "0601c2452f792bf28ebd1116561cee411e7d6586c6e473e4cf97c5304a81ff48",
       "size": 84750
     },
-    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/61679da68b261b56452754c4c96c6e54.json.gz": {
-      "sha256": "8877cfec7657da293b763c798e933769f27cb80fa4c9dc632c5660ae2e08e2c8",
-      "size": 1159514
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/625068dbec8bb8e418a3bd1a79c8f6ff.json.gz": {
+      "sha256": "4b5b8b45654daa858442f740fb62ef47954d53f3842775daf06103ff29b1f46b",
+      "size": 1159981
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/639a6e0d891742dc90f08deda405f9df.json.gz": {
       "sha256": "918faaf0051f95f92b9654fe37b19f5bc0aa3994df98a46a70f9e1d18cbf4e4c",
       "size": 19076
     },
-    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/7a45caa553877380e43cd36b53819010.json.gz": {
-      "sha256": "3d153a37d90a8f14fcf86f2a917c8b177dd5d0a5e78d3a458c849aed5b30ea02",
-      "size": 42840
-    },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/a4770156ca086233060afde2919150ec.json.gz": {
       "sha256": "218620498e750da4dfcfe7ef556a572df4b5bf0bd5c6108fa125e7b5227cc973",
       "size": 17809
-    },
-    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/d36f8e6bd927f0fbadc54ef8b5b0a291.json.gz": {
-      "sha256": "1a95df80ccf6cec304a20f23832c25a7151ef0c5b09053fc79d128ca5a44d69f",
-      "size": 4503661
     },
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/d783717bf761627e29848ef1dc4149f3.json.gz": {
       "sha256": "3ef8c859107242f486cd5ac2dbea7212048a2d31a589e3ec1f86871789c3e15d",
@@ -522,6 +530,10 @@
     "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/f0bbf417fcef4eb31f5092898f0cc370.json.gz": {
       "sha256": "12b63f675de0d3d01e9923a904649cacf951bac953ca647b3760e6f4fdf88345",
       "size": 32753
+    },
+    "cdn/s3-ap-northeast-2.amazonaws.com/superstar-thesuperstar/version/real/asset/f94db270fbfb27c0b8ab75ed07c72596.json.gz": {
+      "sha256": "f5e4c18999f341cd7cd19b544e0c8bed4e03aa313064c834c76cf03f6eaa9510",
+      "size": 43554
     },
     "update-notices.json": {
       "sha256": "092fce8266b1074f33be80afd8e3711b8e5220806be551c98879414527acf7c7",
